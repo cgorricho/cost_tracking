@@ -1,0 +1,38 @@
+2025-10-08 18:19:54,067 - INFO - === Starting QB to TRE Data Transfer ===
+2025-10-08 18:19:54,067 - INFO - Files validated successfully
+2025-10-08 18:19:54,067 - INFO - QB Source: data/original/QB all Q appeals.xlsx
+2025-10-08 18:19:54,067 - INFO - TRE Template: data/original/TRE Appeal Cost Import NEW TEMPLATE.xlsx
+2025-10-08 18:19:54,068 - INFO - Output Target: data/working/TRE Appeal Cost Import UPDATED.xlsx
+2025-10-08 18:19:54,068 - INFO - Loading QuickBooks data...
+2025-10-08 18:19:54,354 - INFO - Loaded QB file with dimensions: (34, 522)
+2025-10-08 18:19:54,379 - INFO - Found 255 Q-appeal columns with data
+2025-10-08 18:19:54,383 - INFO - Reshaping data from wide to long format...
+2025-10-08 18:19:55,405 - INFO - Reshaped data: 1527 records created
+2025-10-08 18:19:55,406 - INFO - Loading TRE template...
+2025-10-08 18:19:55,492 - INFO - Loaded TRE template with 1377 existing records
+2025-10-08 18:19:55,492 - INFO - Performing quality checks...
+2025-10-08 18:19:55,498 - WARNING - Quality check issues found:
+2025-10-08 18:19:55,498 - WARNING -   - Found 4 negative amounts
+2025-10-08 18:19:55,499 - INFO - DRY RUN: Skipping file write operation
+2025-10-08 18:19:55,509 - INFO - Report saved to: reports/transfer_summary_20251008_181955.txt
+2025-10-08 18:19:55,510 - INFO - === Data Transfer Completed Successfully ===
+2025-10-08 18:20:06,040 - INFO - === Starting QB to TRE Data Transfer ===
+2025-10-08 18:20:06,040 - INFO - Files validated successfully
+2025-10-08 18:20:06,040 - INFO - QB Source: data/original/QB all Q appeals.xlsx
+2025-10-08 18:20:06,040 - INFO - TRE Template: data/original/TRE Appeal Cost Import NEW TEMPLATE.xlsx
+2025-10-08 18:20:06,040 - INFO - Output Target: data/working/TRE Appeal Cost Import UPDATED.xlsx
+2025-10-08 18:20:06,040 - INFO - Loading QuickBooks data...
+2025-10-08 18:20:06,208 - INFO - Loaded QB file with dimensions: (34, 522)
+2025-10-08 18:20:06,229 - INFO - Found 255 Q-appeal columns with data
+2025-10-08 18:20:06,232 - INFO - Reshaping data from wide to long format...
+2025-10-08 18:20:07,124 - INFO - Reshaped data: 1527 records created
+2025-10-08 18:20:07,124 - INFO - Loading TRE template...
+2025-10-08 18:20:07,207 - INFO - Loaded TRE template with 1377 existing records
+2025-10-08 18:20:07,207 - INFO - Performing quality checks...
+2025-10-08 18:20:07,208 - WARNING - Quality check issues found:
+2025-10-08 18:20:07,208 - WARNING -   - Found 4 negative amounts
+2025-10-08 18:20:07,208 - INFO - Merging data with template and saving...
+2025-10-08 18:20:07,414 - INFO - Data saved to: data/working/TRE Appeal Cost Import UPDATED.xlsx
+2025-10-08 18:20:07,414 - INFO - Total records in output: 2904
+2025-10-08 18:20:07,421 - INFO - Report saved to: reports/transfer_summary_20251008_182007.txt
+2025-10-08 18:20:07,421 - INFO - === Data Transfer Completed Successfully ===

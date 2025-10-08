@@ -1,0 +1,33 @@
+
+ACN USA - QB to TRE Data Transfer Report
+=======================================
+Generated: 2025-10-08 18:20:07
+Transfer Mode: LIVE
+
+SOURCE FILES:
+QB File: data/original/QB all Q appeals.xlsx
+TRE Template: data/original/TRE Appeal Cost Import NEW TEMPLATE.xlsx
+Output File: data/working/TRE Appeal Cost Import UPDATED.xlsx
+
+TRANSFER STATISTICS:
+Total Records Processed: 1,527
+Total Amount Transferred: $22,194,378.37
+Unique Q-Appeals: 253
+
+EXPENSE CATEGORY BREAKDOWN:
+  Other resources: 761 records, $14,116,874.48
+  Agency Costs: 279 records, $1,939,022.77
+  Delivery Costs: 246 records, $1,753,022.15
+  Production Costs: 241 records, $4,385,458.97
+
+APPEAL BREAKDOWN (Top 10):
+  Q1001: 6 records, $109,954.18
+  Q1002: 6 records, $39,941.61
+  Q1003: 6 records, $39,621.88
+  Q1004: 6 records, $42,829.76
+  Q1005: 6 records, $93,906.48
+  Q1101: 6 records, $170,035.42
+  Q1102: 6 records, $42,639.07
+  Q1103: 6 records, $46,511.48
+  Q1104: 6 records, $230,671.52
+  Q1105: 6 records, $82,210.11
